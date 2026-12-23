@@ -1,0 +1,179 @@
+{
+  "generatedAt": "2026-12-23T09:50:01.965Z",
+  "ramanujanDsp": {
+    "identitiesVerified": {
+      "orthoChecks": 210,
+      "multChecks": 1536
+    },
+    "signalLength": 4096,
+    "truePeriods": [
+      7,
+      13,
+      29
+    ],
+    "topDetected": [
+      {
+        "q": 7,
+        "energy": 924.59
+      },
+      {
+        "q": 13,
+        "energy": 329.93
+      },
+      {
+        "q": 29,
+        "energy": 104.7
+      },
+      {
+        "q": 8,
+        "energy": 2.07
+      },
+      {
+        "q": 2,
+        "energy": 1.69
+      }
+    ],
+    "msPerSpectrum": 1,
+    "samplesPerSec": 4115764
+  },
+  "zarembaQmc": {
+    "integrand": "sin(pi*x)*sin(pi*y)*(1 + x*y) on [0,1]^2 (exact = 5/pi^2)",
+    "benchmarks": [
+      {
+        "N": 256,
+        "a": 159,
+        "maxQuotient": 3,
+        "quotients": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          2,
+          1,
+          2
+        ],
+        "zarembaErr": 0.00005436,
+        "mcAvgErr": 0.01975,
+        "accuracyGainX": 363.3
+      },
+      {
+        "N": 1024,
+        "a": 625,
+        "maxQuotient": 3,
+        "quotients": [
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          1,
+          3,
+          1,
+          2
+        ],
+        "zarembaErr": 0.000005278,
+        "mcAvgErr": 0.01035,
+        "accuracyGainX": 1960.3
+      },
+      {
+        "N": 4096,
+        "a": 2529,
+        "maxQuotient": 3,
+        "quotients": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        "zarembaErr": 3.528e-7,
+        "mcAvgErr": 0.002951,
+        "accuracyGainX": 8365.6
+      },
+      {
+        "N": 16384,
+        "a": 10127,
+        "maxQuotient": 3,
+        "quotients": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "zarembaErr": 2.612e-8,
+        "mcAvgErr": 0.002447,
+        "accuracyGainX": 93678.8
+      }
+    ]
+  },
+  "lonelyRunnerTdma": {
+    "benchmarks": [
+      {
+        "streams": 5,
+        "denomBits": 10,
+        "minDistFloat": 0.4121,
+        "exactOneThirdGuaranteed": true,
+        "solveMs": 0.024,
+        "blindRandomProb": "4.12e-3"
+      },
+      {
+        "streams": 10,
+        "denomBits": 20,
+        "minDistFloat": 0.425926,
+        "exactOneThirdGuaranteed": true,
+        "solveMs": 0.006,
+        "blindRandomProb": "1.69e-5"
+      },
+      {
+        "streams": 20,
+        "denomBits": 40,
+        "minDistFloat": 0.412037,
+        "exactOneThirdGuaranteed": true,
+        "solveMs": 0.017,
+        "blindRandomProb": "2.87e-10"
+      },
+      {
+        "streams": 40,
+        "denomBits": 80,
+        "minDistFloat": 0.425925,
+        "exactOneThirdGuaranteed": true,
+        "solveMs": 0.065,
+        "blindRandomProb": "8.23e-20"
+      }
+    ]
+  },
+  "glogMcts": {
+    "nodesEvaluated": 10000,
+    "armsPerNode": 8,
+    "exactAgreements": 10000,
+    "agreementPct": 100,
+    "maxScoreDrift": 4.935e-7,
+    "totalMs": 86.3,
+    "nodesPerSec": 115860
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "name": "ZeroDep-NT",
+  "version": "1.0.0",
+  "leanVersion": "leanprover/lean4:v4.36.0",
+  "generatedAt": "2026-12-23T09:26:15.166Z",
+  "summary": {
+    "coreKernelFile": "ZeroDepNT_Core.lean",
+    "coreKernelLines": 341,
+    "coreKernelTheorems": 17,
+    "coreKernelCompileMs": 1549.4,
+    "archiveModules": 6,
+    "archiveTotalLines": 21631,
+    "archivePublicTheorems": 888,
+    "archiveTotalColdCompileMs": 70770.5,
+    "benchmarkProblemCount": 50,
+    "trustBoundary": "0 sorry, 0 axiom, 0 Classical, 0 native_decide, 0 external imports"
+  },
+  "moduleStats": [
+    {
+      "part": "Part I",
+      "file": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "lines": 3096,
+      "publicTheorems": 105,
+      "universalTheorems": 84,
+      "pickedForBenchmark": 8,
+      "coldCompileMs": 12926.6,
+      "trustBoundary": "CLEAN (0 sorry, 0 axiom, 0 import)"
+    },
+    {
+      "part": "Part II",
+      "file": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "lines": 2274,
+      "publicTheorems": 136,
+      "universalTheorems": 21,
+      "pickedForBenchmark": 8,
+      "coldCompileMs": 5833.4,
+      "trustBoundary": "CLEAN (0 sorry, 0 axiom, 0 import)"
+    },
+    {
+      "part": "Part III",
+      "file": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "lines": 1568,
+      "publicTheorems": 92,
+      "universalTheorems": 36,
+      "pickedForBenchmark": 8,
+      "coldCompileMs": 4433.4,
+      "trustBoundary": "CLEAN (0 sorry, 0 axiom, 0 import)"
+    },
+    {
+      "part": "Part IV",
+      "file": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "lines": 8157,
+      "publicTheorems": 253,
+      "universalTheorems": 136,
+      "pickedForBenchmark": 8,
+      "coldCompileMs": 33619.9,
+      "trustBoundary": "CLEAN (0 sorry, 0 axiom, 0 import)"
+    },
+    {
+      "part": "Part V",
+      "file": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "lines": 2202,
+      "publicTheorems": 75,
+      "universalTheorems": 42,
+      "pickedForBenchmark": 8,
+      "coldCompileMs": 5160.2,
+      "trustBoundary": "CLEAN (0 sorry, 0 axiom, 0 import)"
+    },
+    {
+      "part": "Part VI",
+      "file": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "lines": 4334,
+      "publicTheorems": 227,
+      "universalTheorems": 80,
+      "pickedForBenchmark": 10,
+      "coldCompileMs": 8797,
+      "trustBoundary": "CLEAN (0 sorry, 0 axiom, 0 import)"
+    }
+  ],
+  "problems": [
+    {
+      "id": "ZDNT-01",
+      "tier": "Tier 1: Chamber & Sieve Foundations",
+      "sourceModule": "Part I",
+      "sourceFile": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "line": 55,
+      "theoremName": "square_mod_two",
+      "statement": "theorem square_mod_two (S : Nat) : (S * S) % 2 = S % 2 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-02",
+      "tier": "Tier 1: Chamber & Sieve Foundations",
+      "sourceModule": "Part I",
+      "sourceFile": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "line": 221,
+      "theoremName": "even_shell_identity",
+      "statement": "theorem even_shell_identity (S j a m : Nat) (ha : a ≤ S) (hsub : a * a ≤ 2 * m * (S - a)) : (S - a) * (S + a + 2 * m) = S * S + j ↔ 2 * m * (S - a) - a * a = j := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-03",
+      "tier": "Tier 1: Chamber & Sieve Foundations",
+      "sourceModule": "Part I",
+      "sourceFile": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "line": 392,
+      "theoremName": "multiplicity_void_identity",
+      "statement": "theorem multiplicity_void_identity (ws : List Nat) : m0Count ws + totalHits ws = ws.length + surplusHits ws := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-04",
+      "tier": "Tier 1: Chamber & Sieve Foundations",
+      "sourceModule": "Part I",
+      "sourceFile": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "line": 645,
+      "theoremName": "wedge_mod3_xor",
+      "statement": "theorem wedge_mod3_xor (x y : Nat) (hy : y ≤ x) (hndvd : (x * x - y * y) % 3 ≠ 0) : (x % 3 = 0 ∧ y % 3 ≠ 0) ∨ (x % 3 ≠ 0 ∧ y % 3 = 0) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-05",
+      "tier": "Tier 1: Chamber & Sieve Foundations",
+      "sourceModule": "Part I",
+      "sourceFile": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "line": 918,
+      "theoremName": "asymptotic_branch_u_lt_half_S",
+      "statement": "theorem asymptotic_branch_u_lt_half_S (S x y : Nat) (hS : 5 ≤ S) (hyx : y ≤ x) (hyS : S ≤ y) (hhi : x * x - y * y ≤ S * S + S) : 2 * (x - y) < S := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-06",
+      "tier": "Tier 1: Chamber & Sieve Foundations",
+      "sourceModule": "Part I",
+      "sourceFile": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "line": 1145,
+      "theoremName": "plateau_eliminated_u_law",
+      "statement": "theorem plateau_eliminated_u_law (S Q u r v k : Nat) (hS : S = Q * u + r) (huv : S * S + k = u * v) : plateauCoord Q S u v * ((S : Int) - (r : Int)) - (Q : Int) * ((r : Int) * (r : Int)) = (Q : Int) * (k : Int) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-07",
+      "tier": "Tier 1: Chamber & Sieve Foundations",
+      "sourceModule": "Part I",
+      "sourceFile": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "line": 1600,
+      "theoremName": "dead_zone_below_S",
+      "statement": "theorem dead_zone_below_S (S t k q : Nat) (ht_lt : t < S) (hp_odd : (S - t) % 2 = 1) (ht_dead : t * t + 2 * t < S) (hk_lo : 1 ≤ k) (hk_hi : k ≤ S) (hn_odd : (S * S + k) % 2 = 1) (hdvd : S * S + k = (S - t) * q) : False := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-08",
+      "tier": "Tier 1: Chamber & Sieve Foundations",
+      "sourceModule": "Part I",
+      "sourceFile": "GPS_Lean_Part_I_Chambers_Sieves.lean",
+      "line": 1863,
+      "theoremName": "circle_annulus_subA_mod4",
+      "statement": "theorem circle_annulus_subA_mod4 (S a b k : Nat) (hS_even : S % 2 = 0) (hk_odd : k % 2 = 1) (heq : a * a + b * b = S * S + k) : k % 4 = 1 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-09",
+      "tier": "Tier 2: Dipoles, Rational Log & Classicals",
+      "sourceModule": "Part II",
+      "sourceFile": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "line": 13,
+      "theoremName": "glogP_append",
+      "statement": "theorem glogP_append (w : Nat → Int) (xs ys : List (Nat × Nat)) : glogP w (xs ++ ys) = glogP w xs + glogP w ys := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-10",
+      "tier": "Tier 2: Dipoles, Rational Log & Classicals",
+      "sourceModule": "Part II",
+      "sourceFile": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "line": 40,
+      "theoremName": "H_GPS_composite_pos",
+      "statement": "theorem H_GPS_composite_pos (w : Nat → Nat) (surprise : Nat → Nat → Nat) (h_pos : ∀ m t, 0 < m → m < t → 0 < surprise m t) (p1 e1 p2 e2 : Nat) (h1 : 0 < e1 * w p1) (h2 : 0 < e2 * w p2) : 0 < entropyNum w surprise [(p1, e1), (p2, e2)] := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-11",
+      "tier": "Tier 2: Dipoles, Rational Log & Classicals",
+      "sourceModule": "Part II",
+      "sourceFile": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "line": 527,
+      "theoremName": "div_mul_le_self",
+      "statement": "theorem div_mul_le_self (a q : Nat) : (a / q) * q ≤ a := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-12",
+      "tier": "Tier 2: Dipoles, Rational Log & Classicals",
+      "sourceModule": "Part II",
+      "sourceFile": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "line": 553,
+      "theoremName": "oddMults_chamber_le_one",
+      "statement": "theorem oddMults_chamber_le_one (lo N d : Nat) (hd0 : 0 < d) (hN : N < 2 * d) : oddMults lo (lo + N) d ≤ 1 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-13",
+      "tier": "Tier 2: Dipoles, Rational Log & Classicals",
+      "sourceModule": "Part II",
+      "sourceFile": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "line": 578,
+      "theoremName": "odd_band_m_bot_eq",
+      "statement": "theorem odd_band_m_bot_eq (j N d : Nat) (hd0 : 0 < d) (hlo : (2 * j + 1) * d ≤ N) (hhi : N < (2 * j + 2) * d) : oddMults 0 N d = j + 1 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-14",
+      "tier": "Tier 2: Dipoles, Rational Log & Classicals",
+      "sourceModule": "Part II",
+      "sourceFile": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "line": 644,
+      "theoremName": "binom_four_terms_le",
+      "statement": "theorem binom_four_terms_le (a k : Nat) (hk : 3 ≤ k) : 6 * a ^ k + 6 * k * a ^ (k - 1) + 3 * k * (k - 1) * a ^ (k - 2) + k * (k - 1) * (k - 2) * a ^ (k - 3) ≤ 6 * (a + 1) ^ k := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-15",
+      "tier": "Tier 2: Dipoles, Rational Log & Classicals",
+      "sourceModule": "Part II",
+      "sourceFile": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "line": 844,
+      "theoremName": "no_four_sqrtS_factors",
+      "statement": "theorem no_four_sqrtS_factors (S a b c d : Nat) (hhi : a * b * c * d ≤ S * S + S) (ha : S < a * a) (hb : S < b * b) (hc : S < c * c) (hd : S < d * d) : False := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-16",
+      "tier": "Tier 2: Dipoles, Rational Log & Classicals",
+      "sourceModule": "Part II",
+      "sourceFile": "GPS_Lean_Part_II_Dipoles_Riemann.lean",
+      "line": 1010,
+      "theoremName": "three_primes_ge_quad_sum",
+      "statement": "theorem three_primes_ge_quad_sum (fs : List Nat) (hbound : ∀ f ∈ fs, f ≤ 3) : sumQuadWt fs ≤ 3 * (countZeros fs : Int) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-17",
+      "tier": "Tier 2: Dynamics & Diophantine Shells",
+      "sourceModule": "Part III",
+      "sourceFile": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "line": 48,
+      "theoremName": "chamber_exit_eq_entry_plus_width",
+      "statement": "theorem chamber_exit_eq_entry_plus_width (S : Nat) : chamberExit S = chamberEntry S + chamberWidth S := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-18",
+      "tier": "Tier 2: Dynamics & Diophantine Shells",
+      "sourceModule": "Part III",
+      "sourceFile": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "line": 123,
+      "theoremName": "odd_wall_mod_six",
+      "statement": "theorem odd_wall_mod_six (q : Nat) : T (chamberEntry (2 * q + 1)) % 6 = 2 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-19",
+      "tier": "Tier 2: Dynamics & Diophantine Shells",
+      "sourceModule": "Part III",
+      "sourceFile": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "line": 335,
+      "theoremName": "infinite_exit_wall_transport",
+      "statement": "theorem infinite_exit_wall_transport (m u : Nat) (hu : 1 ≤ u) : T_iter (2 * m) ((2 ^ m * u) * (2 ^ m * u) - 1) = (3 ^ m * u) * (3 ^ m * u) - 1 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-20",
+      "tier": "Tier 2: Dynamics & Diophantine Shells",
+      "sourceModule": "Part III",
+      "sourceFile": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "line": 575,
+      "theoremName": "divisorLambdaSum_eq_one_iff",
+      "statement": "theorem divisorLambdaSum_eq_one_iff (exps : List ℕ) : divisorLambdaSum exps = 1 ↔ (∀ e ∈ exps, e % 2 = 0) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-21",
+      "tier": "Tier 2: Dynamics & Diophantine Shells",
+      "sourceModule": "Part III",
+      "sourceFile": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "line": 767,
+      "theoremName": "fact_succ",
+      "statement": "theorem fact_succ (n : Nat) : fact (n + 1) = (n + 1) * fact n := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-22",
+      "tier": "Tier 2: Dynamics & Diophantine Shells",
+      "sourceModule": "Part III",
+      "sourceFile": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "line": 967,
+      "theoremName": "brocard_p_minus_2_residue",
+      "statement": "theorem brocard_p_minus_2_residue {p m : Nat} (hp2 : 2 ≤ p) (hw : ZModEq p (fact (p - 1)) (-1)) (h : fact (p - 2) + 1 = m * m) : ZModEq p ((m : Int) * (m : Int)) 2 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-23",
+      "tier": "Tier 2: Dynamics & Diophantine Shells",
+      "sourceModule": "Part III",
+      "sourceFile": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "line": 1214,
+      "theoremName": "four_pow_odd_layer_square_free",
+      "statement": "theorem four_pow_odd_layer_square_free (j a b q : Nat) (hba : b ≤ a) : 4 ^ j * (2 * a + 1) - 4 ^ j * (2 * b + 1) ≠ (2 ^ j * (2 * q + 1)) * (2 ^ j * (2 * q + 1)) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-24",
+      "tier": "Tier 2: Dynamics & Diophantine Shells",
+      "sourceModule": "Part III",
+      "sourceFile": "GPS_Lean_Part_III_Dynamics_Diophantine.lean",
+      "line": 1341,
+      "theoremName": "pythagorean_chamber_gap_a",
+      "statement": "theorem pythagorean_chamber_gap_a (u v : Nat) (huv : v ≤ u) : pythC u v - pythA u v = 2 * (v * v) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-25",
+      "tier": "Tier 3: Modular & CongMod Obstructions",
+      "sourceModule": "Part IV",
+      "sourceFile": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "line": 758,
+      "theoremName": "grimm_hall_span4_half_chamber",
+      "statement": "theorem grimm_hall_span4_half_chamber {S n : Nat} (hS : 1 ≤ S) (T ps : List Nat) (hT_nd : T.Nodup) (hps_nd : ps.Nodup) (hT_ch : ∀ x ∈ T, S * S < x ∧ x ≤ S * S + S) (hT_span : ∀ x ∈ T, n ≤ x ∧ x ≤ n + 4) (hps_prime : ∀ p ∈ ps, IsPrime p) (hcov : ∀ x ∈ T, Covers ps x) : T.length ≤ ps.length := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-26",
+      "tier": "Tier 3: Modular & CongMod Obstructions",
+      "sourceModule": "Part IV",
+      "sourceFile": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "line": 1590,
+      "theoremName": "brocard_mod4_exclusion",
+      "statement": "theorem brocard_mod4_exclusion {n : Nat} (c : Int) (hn : 4 ≤ n) (hc : c % 4 = 3) : ∀ m : Nat, (fact n : Int) + c ≠ (m : Int) ^ 2 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-27",
+      "tier": "Tier 3: Modular & CongMod Obstructions",
+      "sourceModule": "Part IV",
+      "sourceFile": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "line": 1634,
+      "theoremName": "brocard_c30_ge11",
+      "statement": "theorem brocard_c30_ge11 (n m : Nat) (hn : 11 ≤ n) : (fact n : Int) + 30 ≠ (m : Int) ^ 2 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-28",
+      "tier": "Tier 3: Modular & CongMod Obstructions",
+      "sourceModule": "Part IV",
+      "sourceFile": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "line": 1732,
+      "theoremName": "goormaghtigh_m3_no_mod41",
+      "statement": "theorem goormaghtigh_m3_no_mod41 (x : Nat) : ¬ (41 ∣ x * x + x + 1) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-29",
+      "tier": "Tier 3: Modular & CongMod Obstructions",
+      "sourceModule": "Part IV",
+      "sourceFile": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "line": 3795,
+      "theoremName": "chamber_lagrange_2mod4_shift0",
+      "statement": "theorem chamber_lagrange_2mod4_shift0 (n S : Nat) (hn : n % 4 = 2) (hS : S * S ≤ n) : ¬ Obstructed3Sq (n - S * S) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-30",
+      "tier": "Tier 3: Modular & CongMod Obstructions",
+      "sourceModule": "Part IV",
+      "sourceFile": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "line": 4873,
+      "theoremName": "inj_surj_fin",
+      "statement": "theorem inj_surj_fin {f : Nat → Nat} {b : Nat} (hrange : ∀ x, x < b → f x < b) (hinj : ∀ x y, x < b → y < b → f x = f y → x = y) : ∀ target, target < b → ∃ x, x < b ∧ f x = target := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-31",
+      "tier": "Tier 3: Modular & CongMod Obstructions",
+      "sourceModule": "Part IV",
+      "sourceFile": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "line": 6315,
+      "theoremName": "kurepa_frozen_mod9",
+      "statement": "theorem kurepa_frozen_mod9 (n : Nat) (hn : 6 ≤ n) : kurepaLeftFact n % 9 = 1 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-32",
+      "tier": "Tier 3: Modular & CongMod Obstructions",
+      "sourceModule": "Part IV",
+      "sourceFile": "GPS_Lean_Part_IV_Bricks_Ramanujan_CongMod.lean",
+      "line": 7216,
+      "theoremName": "lonely_runner_lacunary_4x",
+      "statement": "theorem lonely_runner_lacunary_4x (v0 : Nat) (vs : List Nat) (hv0 : 1 ≤ v0) (hlac : IsLacunary4 v0 vs) : ∃ M D : Nat, 0 < M ∧ 0 < D ∧ D ≤ 3 * circleDistScaled (M * v0) D ∧ (∀ w, w ∈ vs → D ≤ 3 * circleDistScaled (M * w) D) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-33",
+      "tier": "Tier 3: Rotors, Spheres & Spectral Codes",
+      "sourceModule": "Part V",
+      "sourceFile": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "line": 68,
+      "theoremName": "mat2_tr_step",
+      "statement": "theorem mat2_tr_step (x : Nat) : (Mat2.step x).tr = Mat2.step x := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-34",
+      "tier": "Tier 3: Rotors, Spheres & Spectral Codes",
+      "sourceModule": "Part V",
+      "sourceFile": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "line": 184,
+      "theoremName": "maxEntry_append",
+      "statement": "theorem maxEntry_append (xs ys : List Nat) : maxEntry (xs ++ ys) = max (maxEntry xs) (maxEntry ys) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-35",
+      "tier": "Tier 3: Rotors, Spheres & Spectral Codes",
+      "sourceModule": "Part V",
+      "sourceFile": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "line": 399,
+      "theoremName": "powSumInt_map_add",
+      "statement": "theorem powSumInt_map_add (d : Int) (xs : List Int) (j : Nat) : powSumInt (xs.map (· + d)) j = evalShiftSum d xs j j := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-36",
+      "tier": "Tier 3: Rotors, Spheres & Spectral Codes",
+      "sourceModule": "Part V",
+      "sourceFile": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "line": 548,
+      "theoremName": "chamber_hyperbola_bounds",
+      "statement": "theorem chamber_hyperbola_bounds (S h a b : Nat) (_hS : 1 ≤ S) (hh1 : 1 ≤ h) (hh2 : h ≤ 2 * S) (_ha1 : 1 < a) (hab : a ≤ b) (hmul : a * b = S * S + h) : a ≤ S ∧ S + 1 ≤ b ∧ 2 * S + 1 ≤ a + b ∧ ((S * S + h) % 2 = 1 → a % 2 = 1 ∧ b % 2 = 1 ∧ 2 * S + 2 ≤ a + b) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-37",
+      "tier": "Tier 3: Rotors, Spheres & Spectral Codes",
+      "sourceModule": "Part V",
+      "sourceFile": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "line": 805,
+      "theoremName": "rudin_shapiro_flatness",
+      "statement": "theorem rudin_shapiro_flatness (z : GaussInt) (hz : normSq z = 1) (k : Nat) : normSq (rsPair z k).1 + normSq (rsPair z k).2 = (2 : Int) ^ (k + 1) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-38",
+      "tier": "Tier 3: Rotors, Spheres & Spectral Codes",
+      "sourceModule": "Part V",
+      "sourceFile": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "line": 961,
+      "theoremName": "allPosDiffs_length",
+      "statement": "theorem allPosDiffs_length (xs : List Nat) : 2 * (allPosDiffs xs).length = xs.length * (xs.length - 1) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-39",
+      "tier": "Tier 3: Rotors, Spheres & Spectral Codes",
+      "sourceModule": "Part V",
+      "sourceFile": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "line": 1362,
+      "theoremName": "dotShift_self_eq_length",
+      "statement": "theorem dotShift_self_eq_length : ∀ xs : List Int, IsSigned xs → dotShift xs xs = (xs.length : Int) | [], _ => rfl | x :: xs, ⟨hx, hxs⟩ => by have hxx : x * x = 1 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-40",
+      "tier": "Tier 3: Rotors, Spheres & Spectral Codes",
+      "sourceModule": "Part V",
+      "sourceFile": "GPS_Lean_Part_V_Rotors_Spheres_Spectra.lean",
+      "line": 1488,
+      "theoremName": "euler41_no_divisor_le_40",
+      "statement": "theorem euler41_no_divisor_le_40 (n d : Nat) (hd2 : 2 ≤ d) (hd40 : d ≤ 40) : ¬ (d ∣ euler41 n) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-41",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 49,
+      "theoremName": "gnomon_line_identity",
+      "statement": "theorem gnomon_line_identity (S a m : Int) : (S - a) * (S + 1 + a + m) = S * (S + 1) + (m * S - a * (a + m + 1)) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-42",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 233,
+      "theoremName": "quadratic_nonresidue_immunity",
+      "statement": "theorem quadratic_nonresidue_immunity (p : Nat) (d : Int) (hno : ∀ t : Int, (t * t - (1 - 4 * d)) % (p : Int) ≠ 0) : ∀ S : Int, (S * S + S + d) % (p : Int) ≠ 0 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-43",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 381,
+      "theoremName": "sq_sub_sq_eq",
+      "statement": "theorem sq_sub_sq_eq (a h : Int) : (a + h) * (a + h) - h * h = a * (a + 2 * h) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-44",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 479,
+      "theoremName": "euler_17_41_finite_overlaps",
+      "statement": "theorem euler_17_41_finite_overlaps (A1 A2 : Int) (hA1 : 0 ≤ A1) (hA2 : 1 ≤ A2) (heq : A1 * A1 - A2 * A2 = 24) : (A1 = 7 ∧ A2 = 5) ∨ (A1 = 5 ∧ A2 = 1) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-45",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 716,
+      "theoremName": "half_period_mirror",
+      "statement": "theorem half_period_mirror (d a p : Int) : colF d (p - 1 - a) - colF d a = p * (p - 2 * a - 1) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-46",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 872,
+      "theoremName": "doubled_chamber_span_bound",
+      "statement": "theorem doubled_chamber_span_bound (S x1 x2 : Nat) (h1 : InDoubledChamber S x1) (h2 : InDoubledChamber S x2) (hlt : x1 < x2) : x2 - x1 ≤ 2 * S := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-47",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 1016,
+      "theoremName": "hyperbolic_fiber_disjointness",
+      "statement": "theorem hyperbolic_fiber_disjointness (S A : Nat) (_hA2 : A ≥ 2) (hAS : A + 2 ≤ S) : S * S * A < (S * S - S) * (A + 1) := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-48",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 1921,
+      "theoremName": "coprime_sq",
+      "statement": "theorem coprime_sq (a b : ℕ) (h : Nat.gcd a b = 1) : Nat.gcd (a * a) (b * b) = 1 := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-49",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 3260,
+      "theoremName": "sum1_congr",
+      "statement": "theorem sum1_congr (f g : ℕ → ℕ) (n : ℕ) (h : ∀ k, 1 ≤ k → k ≤ n → f k = g k) : sum1 f n = sum1 g n := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    },
+    {
+      "id": "ZDNT-50",
+      "tier": "Tier 4: Gnomon Chains & Lattice Phase Atlas",
+      "sourceModule": "Part VI",
+      "sourceFile": "GPS_Lean_Part_VI_Gnomon_Conjectures_Phases.lean",
+      "line": 4005,
+      "theoremName": "franklin_addOnePrefix_sum",
+      "statement": "theorem franklin_addOnePrefix_sum (m : ℕ) (xs : List ℕ) (hm : m ≤ xs.length) : listSum (addOnePrefix m xs) = listSum xs + m := by sorry",
+      "rules": "Init-only Lean 4.36.0: zero imports, zero sorry, zero Classical, zero native_decide."
+    }
+  ]
+}

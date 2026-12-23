@@ -1,0 +1,103 @@
+{
+  "generatedAt": "2026-12-23T09:50:01.710Z",
+  "results": [
+    {
+      "label": "RSA-512 (close primes, ~50K steps)",
+      "modulusBits": 512,
+      "gapBits": 138,
+      "stepsScanned": 50000,
+      "bannedSlopePrimesLe53": [
+        5,
+        7,
+        19,
+        31,
+        43,
+        47,
+        53
+      ],
+      "theorem31Violations": 0,
+      "naiveMs": 138.3,
+      "naiveExtrapolated": false,
+      "naiveIsqrtCalls": 50000,
+      "qnrMs": 0.7,
+      "qnrIsqrtCalls": 4,
+      "rejectionPct": 99.992,
+      "theoreticalRejectionPct": 99.9847,
+      "speedupX": 190.9,
+      "isqrtReductionX": 12500
+    },
+    {
+      "label": "RSA-1024 (close primes, ~100K steps)",
+      "modulusBits": 1024,
+      "gapBits": 266,
+      "stepsScanned": 100000,
+      "bannedSlopePrimesLe53": [
+        3,
+        7,
+        17,
+        23,
+        31,
+        43,
+        47
+      ],
+      "theorem31Violations": 0,
+      "naiveMs": 403.4,
+      "naiveExtrapolated": false,
+      "naiveIsqrtCalls": 100000,
+      "qnrMs": 0.6,
+      "qnrIsqrtCalls": 24,
+      "rejectionPct": 99.976,
+      "theoreticalRejectionPct": 99.9797,
+      "speedupX": 656.7,
+      "isqrtReductionX": 4166.7
+    },
+    {
+      "label": "RSA-2048 (close primes, ~50K steps)",
+      "modulusBits": 2048,
+      "gapBits": 522,
+      "stepsScanned": 50000,
+      "bannedSlopePrimesLe53": [
+        7,
+        11,
+        13,
+        23,
+        31,
+        37,
+        53
+      ],
+      "theorem31Violations": 0,
+      "naiveMs": 347.7,
+      "naiveExtrapolated": false,
+      "naiveIsqrtCalls": 50000,
+      "qnrMs": 0.4,
+      "qnrIsqrtCalls": 5,
+      "rejectionPct": 99.99,
+      "theoreticalRejectionPct": 99.9937,
+      "speedupX": 910.1,
+      "isqrtReductionX": 10000
+    },
+    {
+      "label": "RSA-2048 (wider gap, ~500K steps)",
+      "modulusBits": 2048,
+      "gapBits": 523,
+      "stepsScanned": 500000,
+      "bannedSlopePrimesLe53": [
+        5,
+        17,
+        23,
+        29,
+        43
+      ],
+      "theorem31Violations": 0,
+      "naiveMs": 3330,
+      "naiveExtrapolated": false,
+      "naiveIsqrtCalls": 500000,
+      "qnrMs": 0.9,
+      "qnrIsqrtCalls": 40,
+      "rejectionPct": 99.992,
+      "theoreticalRejectionPct": 99.9924,
+      "speedupX": 3625.9,
+      "isqrtReductionX": 12500
+    }
+  ]
+}

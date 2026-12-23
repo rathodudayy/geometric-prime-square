@@ -1,0 +1,29 @@
+{
+  "name": "geometric-prime-square",
+  "version": "1.0.0",
+  "description": "The Geometric Prime Square (GPS) Trilogy, standalone Init-only Lean 4.36.0 archive (905 public theorems, 0 sorry), and 7 zero-dependency applied computer science systems.",
+  "author": "Udaybhansinh Rathod <https://udayrathod.com>",
+  "license": "MIT",
+  "homepage": "https://udayrathod.com/math",
+  "keywords": [
+    "number-theory",
+    "lean4",
+    "zero-knowledge",
+    "r1cs",
+    "solidity",
+    "circom",
+    "rsa-audit",
+    "ramanujan-sums",
+    "quasi-monte-carlo",
+    "mcts"
+  ],
+  "scripts": {
+    "test": "node run_all_tests.js",
+    "bench:glog": "node systems/glog_zk/benchmark.js",
+    "bench:qnr": "node systems/qnr_fermat/benchmark.js",
+    "bench:wave2": "node systems/run_wave2_benchmarks.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
